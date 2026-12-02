@@ -5,7 +5,7 @@
     "team_games": 358
   },
   "kickers": {
-    "players": 39,
+    "players": 38,
     "source": "sleeper",
     "teams": 32
   },
@@ -18,7 +18,7 @@
   "season": 2026,
   "seed": 4216,
   "status": "success",
-  "updated_utc": "2026-12-01T10:49:55.372312+00:00",
+  "updated_utc": "2026-12-02T10:50:49.920520+00:00",
   "warnings": [
     "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule.",
     "D/ST board has 28 rows instead of 32.",
