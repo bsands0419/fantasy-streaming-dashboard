@@ -1,8 +1,8 @@
 {
   "current_stats": {
-    "kicker_games": 362,
+    "kicker_games": 365,
     "source": "nflverse",
-    "team_games": 358
+    "team_games": 360
   },
   "kickers": {
     "players": 38,
@@ -18,7 +18,7 @@
   "season": 2026,
   "seed": 4216,
   "status": "success",
-  "updated_utc": "2026-12-03T21:31:50.913840+00:00",
+  "updated_utc": "2026-12-04T11:01:43.513062+00:00",
   "warnings": [
     "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule.",
     "D/ST board has 28 rows instead of 32.",
