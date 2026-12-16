@@ -5,7 +5,7 @@
     "team_games": 416
   },
   "kickers": {
-    "players": 39,
+    "players": 40,
     "source": "sleeper",
     "teams": 32
   },
@@ -18,7 +18,7 @@
   "season": 2026,
   "seed": 4216,
   "status": "success",
-  "updated_utc": "2026-12-15T16:00:38.932541+00:00",
+  "updated_utc": "2026-12-16T05:56:44.787110+00:00",
   "warnings": [
     "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule."
   ],
