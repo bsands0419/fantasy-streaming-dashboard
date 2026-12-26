@@ -18,12 +18,12 @@
   "season": 2026,
   "seed": 4216,
   "status": "success",
-  "updated_utc": "2026-12-25T18:43:19.244656+00:00",
+  "updated_utc": "2026-12-26T02:18:13.812901+00:00",
   "warnings": [
     "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule."
   ],
   "weather": {
-    "games_updated": 11,
+    "games_updated": 8,
     "source": "open-meteo"
   },
   "week": 16
