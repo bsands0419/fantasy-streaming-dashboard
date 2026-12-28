@@ -1,8 +1,8 @@
 {
   "current_stats": {
-    "kicker_games": 468,
+    "kicker_games": 484,
     "source": "nflverse",
-    "team_games": 460
+    "team_games": 476
   },
   "kickers": {
     "players": 41,
@@ -18,12 +18,13 @@
   "season": 2026,
   "seed": 4216,
   "status": "success",
-  "updated_utc": "2026-12-27T18:03:30.335654+00:00",
+  "updated_utc": "2026-12-28T02:06:37.726065+00:00",
   "warnings": [
-    "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule."
+    "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule.",
+    "No outdoor game weather forecasts were added; model will impute weather where unavailable."
   ],
   "weather": {
-    "games_updated": 7,
+    "games_updated": 0,
     "source": "open-meteo"
   },
   "week": 16
