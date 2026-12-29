@@ -18,7 +18,7 @@
   "season": 2026,
   "seed": 4216,
   "status": "success",
-  "updated_utc": "2026-12-28T22:26:54.977628+00:00",
+  "updated_utc": "2026-12-29T04:12:49.136034+00:00",
   "warnings": [
     "ODDS_API_KEY not configured; using the latest lines carried by nflverse schedule.",
     "No outdoor game weather forecasts were added; model will impute weather where unavailable."
